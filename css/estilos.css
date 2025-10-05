@@ -1,0 +1,207 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f5f5;
+}
+
+header,footer {
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+header {
+  height: 100px;
+}
+
+header img {
+  height: 100%;
+}
+.botones-index a {
+  display: inline-block;
+  width: 180px;
+  height: 180px;
+  line-height: 180px;
+  text-align: center;
+  border-radius: 50%;
+  margin: 10px;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto semitransparente */
+.botones-index a::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  /* capa oscura transparente */
+  border-radius: 50%;
+  transition: background-color 0.3s ease;
+}
+
+/* Efecto al pasar el mouse */
+.botones-index a:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.botones-index a:hover::before {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.botones-index {
+  display: flex;
+  flex-direction: row; /* 👈 coloca los botones en vertical */
+  align-items: center;
+  justify-content: center;    /* centra los botones horizontalmente */
+  gap: 50px;
+  margin-top: 30px;
+  height: 450px;
+}
+.izq, .der {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+.centro {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  height: 300px;
+  border-radius: 50px;
+  align-items: center;
+  justify-content:space-around;
+  background-image: url('../images/centro.jpeg');
+  background-size: cover;
+  background-position: center;
+  /* Fondo semi-transparente con overlay */
+  position: relative;
+}
+.centro::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(255, 255, 255, 0.4); /* capa blanca semitransparente */
+}
+.centro h1 {
+  position: relative; /* para que quede por encima del overlay */
+  color: white;       /* color del texto normal */
+  text-align: center;
+  align-content: center;
+  border-radius: 7px;
+  background-color: rgb(34, 92, 158);
+  height: 100px;
+  width: 130px;
+}
+.centro h4 {
+  position: relative; /* para que quede por encima del overlay */
+  color: white;       /* color del texto normal */
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding: 20px;
+  text-align: center;
+}
+
+.producto {
+  display: inline-block;
+  background: white;
+  width: 250px;
+  margin: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  padding: 10px;
+}
+
+hr {
+  border: none;
+  height: 3px;           /* grosor de la línea */
+  background-color: #acc4b0;/* color de la línea */
+  width: 90%;      /* separación desde el h1 */
+}
+
+.producto img {
+  width: 100%;
+  height: 180px;
+  border-radius: 10px;
+}
+.detalle-producto {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.detalle-contenido {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.ingredientes {
+  flex: 1;
+  min-width: 250px;
+  background-color: #f0f0f0;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.ingredientes ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.imagen-producto {
+  flex: 1;
+  min-width: 250px;
+  text-align: center;
+}
+
+.imagen-producto img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+.preparacion {
+  text-align: left;
+  margin-top: 30px;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.preparacion ol {
+  padding-left: 20px;
+}
+
+footer {
+  margin-top: 30px;
+  text-align: center;
+  background-color: #4c574dff;
+}

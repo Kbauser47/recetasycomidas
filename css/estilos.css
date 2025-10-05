@@ -39,18 +39,15 @@ header img {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Efecto semitransparente */
 .botones-index a::before {
   content: "";
   position: absolute;
   inset: 0;
   background-color: rgba(0, 0, 0, 0.5);
-  /* capa oscura transparente */
   border-radius: 50%;
   transition: background-color 0.3s ease;
 }
 
-/* Efecto al pasar el mouse */
 .botones-index a:hover {
   transform: scale(1.1);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
@@ -62,9 +59,9 @@ header img {
 
 .botones-index {
   display: flex;
-  flex-direction: row; /* 👈 coloca los botones en vertical */
+  flex-direction: row;
   align-items: center;
-  justify-content: center;    /* centra los botones horizontalmente */
+  justify-content: center;
   gap: 50px;
   margin-top: 30px;
   height: 450px;
@@ -86,7 +83,6 @@ header img {
   background-image: url('../images/centro.jpeg');
   background-size: cover;
   background-position: center;
-  /* Fondo semi-transparente con overlay */
   position: relative;
 }
 .centro::after {
@@ -96,11 +92,11 @@ header img {
   left: 0;
   right: 0;
   bottom: 0;
-  background-color: rgba(255, 255, 255, 0.4); /* capa blanca semitransparente */
+  background-color: rgba(255, 255, 255, 0.4);
 }
 .centro h1 {
-  position: relative; /* para que quede por encima del overlay */
-  color: white;       /* color del texto normal */
+  position: relative;
+  color: white;
   text-align: center;
   align-content: center;
   border-radius: 7px;
@@ -109,8 +105,8 @@ header img {
   width: 130px;
 }
 .centro h4 {
-  position: relative; /* para que quede por encima del overlay */
-  color: white;       /* color del texto normal */
+  position: relative;
+  color: white;
   text-align: center;
 }
 
@@ -141,9 +137,9 @@ main {
 
 hr {
   border: none;
-  height: 3px;           /* grosor de la línea */
-  background-color: #acc4b0;/* color de la línea */
-  width: 90%;      /* separación desde el h1 */
+  height: 3px;
+  background-color: #acc4b0;
+  width: 90%;
 }
 
 .producto img {
